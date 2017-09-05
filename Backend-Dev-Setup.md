@@ -90,6 +90,21 @@ source venv/bin/activate
 pip install -U -r requirements.txt
 ```
 
+## 2) Local django settings
+Create `local_settings.py` under `antrean/antrean/`. Add local configuration for database.
+```
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql_psycopg2',
+        'NAME': 'antrean',
+        'USER': 'antrean',
+        'PASSWORD': 'antrean',
+        'HOST': '10.0.0.100',
+        'PORT': 5432,
+    }
+}
+```
+
 ## (optional) Create a Super User
 
 ```
