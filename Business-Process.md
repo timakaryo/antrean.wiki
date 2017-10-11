@@ -1,6 +1,6 @@
-### # This is the business prosess this application will tackle
+# This is the business prosess this application will tackle
 
-Simple business prosses 1:
+## Simple business prosses 1:
 1. Pemilik toko membuka tokonya.
 2. Pemilik toko membuka antriannya.
 3. User melihat antrian aktif untuk toko bersangkutan.
