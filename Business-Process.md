@@ -10,3 +10,6 @@
 7. Sistem melakukan kalkulasi rata-rata waktu yang diperlukan untuk menyelesaikan antrian berdasarkan total antrian yang sudah masuk.
 8. Sistem melakukan kalkulasi estimasi waktu kapan antrian setiap user akan dimasukkan ke dalam antrian.
 9. Sistem menampilkan update antrian & estimasi waktu untuk setiap user.
+10. Pemilik toko menutup antriannya.
+11. User sudah tidak bisa mendaftar antrian.
+12. Pemilik toko menutup tokonya.
