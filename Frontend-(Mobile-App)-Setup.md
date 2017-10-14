@@ -1,4 +1,3 @@
-_*Prerequisite: node.js has been installed on your machine_
 # Setup A React-Native Project
 ## Android Studio Installation
 1. Just go to this site: https://developer.android.com/studio/index.html?hl=id and follow the instructions. :)
