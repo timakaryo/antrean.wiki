@@ -16,6 +16,7 @@
    If those two command above return the version of node and npm that you've installed then congratulations, you've installed your nodejs and npm correctly.
 
 ## Create Your React-Native Project
+### Using React-Native Init
 1. Make sure your machine is connected to the internet.
 2. Install the React-Native cli (command line interface) using these command below:  
 `npm install -g react-native-cli`  
@@ -28,3 +29,15 @@
 6. Then start the react-native app by executing:  
 `react-native run-android` to run it on android  
 `react-native run-ios` to run it on ios
+
+### Using Create-React-Native-App
+1. Make sure your machine is connected to the internet.
+2. Install the React-Native cli (command line interface) using these command below:  
+`npm install -g create-react-native-app`  
+3. Make a folder for your workspace.
+4. Navigate to your workspace and create a new react-native project by executing the command below:  
+`create-react-native-app antrean_mobile`  
+5. Start your react-native server using `yarn start`. 
+6. Then start the react-native app by executing:  
+`yarn run android` to run it on android  
+`yarn run ios` to run it on ios
