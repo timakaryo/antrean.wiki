@@ -41,3 +41,12 @@
 6. Then start the react-native app by executing:  
 `yarn run android` to run it on android  
 `yarn run ios` to run it on ios
+
+### Add React-Navigation, Redux, React-Redux and Axios Libraries
+1. Make sure your machine is connected to the internet.
+2. Open terminal and navigate to where your mobile app project is.
+3. Run these command:  
+`yarn add react-navigation`  
+`yarn add redux`  
+`yarn add react-redux`  
+`yarn add axios`  
